@@ -1,0 +1,7 @@
+# Diuji dengan Python 3.13 (lokal) ; Streamlit Community Cloud: pilih Python 3.11 atau 3.12
+streamlit>=1.38
+plotly>=5.20
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.3
